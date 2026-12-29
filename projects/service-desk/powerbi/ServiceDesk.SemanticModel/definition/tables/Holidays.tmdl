@@ -1,0 +1,21 @@
+table Holidays
+
+	column Holiday
+		dataType: dateTime
+		isHidden
+		summarizeBy: none
+		sourceColumn: Holiday
+
+	column Name
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Name
+
+	partition Holidays = m
+		mode: import
+		source =
+				let
+				    Raw = Table.PromoteHeaders(Csv.Document(File.Contents(Folder & "holidays.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]))
+				in
+				    Table.TransformColumnTypes(Raw, {{"Holiday", type date}}, "en-US")

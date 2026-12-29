@@ -1,0 +1,29 @@
+Bill No,Bill Date,Supplier,Category,Net Amount
+BILL-20190, 01/04/2026,ParcelPoint,freight ,"$1,501.37"
+BILL-20205, 02/04/2026,CloudLedger,Software,278.94
+BILL-20197,05 Apr 2026,City Power,Utilities,"$2,520.46"
+BILL-20182,09/04/2026,SafeHands Import,COGS,"$12,474.33"
+BILL-20186, 10/04/2026,SafeHands Import,COGS,7212.51
+BILL-20182,09/04/2026,SafeHands Import,COGS,"$12,474.33"
+BILL-20188,13-Apr-26,Paperline Mills,Stock purchases,"$11,543.15"
+BILL-20189,13/04/2026,Paperline Mills,Stock purchases,6365.66
+BILL-20204, 13/04/2026,CloudLedger,Telephone,$423.94
+BILL-20185,2026-04-15,Paperline Mills,COGS,7781.37
+BILL-20194,16 Apr 2026,Swift Haulage,Freight,"1,614.61"
+BILL-20206, 16/04/2026,FixIt Services,Repairs,661.07
+BILL-20202,17 Apr 2026,Bright Ads,Misc?,"$1,164.16"
+BILL-20200,18 Apr 2026,Station Garage,Travel,439.20
+BILL-20184,20 Apr 2026,SafeHands Import,COGS,11083.50 
+BILL-20187, 20/04/2026,Paperline Mills,Stock purchases,"6,966.38"
+BILL-20198,2026-04-20,FuelCard Services,Motor,$302.19
+BILL-20183,21 Apr 2026,SafeHands Import,COGS,9367.97
+BILL-20201,2026-04-22,FuelCard Services,Fuel,375.47
+BILL-20191, 24/04/2026,Swift Haulage,Freight,"$1,530.22"
+BILL-20196,24/04/2026,City Power,Rent,2553.46
+BILL-20192,26/04/2026,ParcelPoint,Freight,$827.69
+BILL-20199,26-Apr-26,FuelCard Services,Travel,413.02 
+BILL-20207,26 Apr 2026,Moss & Co Accountants,Accountancy,450.00
+BILL-20193,2026-04-27,Swift Haulage,freight ,"$1,539.66"
+BILL-20203, 27/04/2026,Bright Ads,Advertising,630.69
+BILL-20195,2026-04-30,Payroll,Wages,"$21,500.00"
+BILL-20208,2026-04-30,Bank,Bank charges,$42.34

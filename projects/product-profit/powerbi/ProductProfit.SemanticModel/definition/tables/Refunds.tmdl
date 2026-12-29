@@ -1,0 +1,57 @@
+table Refunds
+	lineageTag: 1139c4e0-5993-428b-a32e-a5001e177b16
+
+	column Date
+		dataType: dateTime
+		isHidden
+		formatString: Long Date
+		lineageTag: 3644565f-ed28-40ff-99da-d3fe3982be50
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column ProductKey
+		dataType: int64
+		isHidden
+		lineageTag: 64081a9f-6645-47b8-a94d-04d832b4d0c5
+		summarizeBy: none
+		sourceColumn: ProductKey
+
+	column ChannelKey
+		dataType: int64
+		isHidden
+		lineageTag: 4303f8d8-36ac-4370-8102-c2081d9c6395
+		summarizeBy: none
+		sourceColumn: ChannelKey
+
+	column RefundUnits
+		dataType: int64
+		isHidden
+		lineageTag: 3b7628e6-5502-45e2-83ad-2e8c3838630c
+		summarizeBy: none
+		sourceColumn: RefundUnits
+
+	column RefundAmount
+		dataType: double
+		isHidden
+		lineageTag: d8a6106d-76e6-45a6-b6b4-d917d017c79f
+		summarizeBy: none
+		sourceColumn: RefundAmount
+
+	column CostRecovered
+		dataType: double
+		isHidden
+		lineageTag: 99ed543a-8336-4b77-ac12-62b073fc6f6c
+		summarizeBy: none
+		sourceColumn: CostRecovered
+
+	partition Refunds = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database(Server, Database),
+				    View = Source{[Schema="rpt", Item="Refunds"]}[Data]
+				in
+				    View
+

@@ -1,0 +1,45 @@
+table 'Time'
+
+	column WorkDate
+		dataType: dateTime
+		isHidden
+		summarizeBy: none
+		sourceColumn: WorkDate
+
+	column Person
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Person
+
+	column Task
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Task
+
+	column Service
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Service
+
+	column Language
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Language
+
+	column Hours
+		dataType: double
+		isHidden
+		summarizeBy: none
+		sourceColumn: Hours
+
+	partition 'Time' = m
+		mode: import
+		source =
+				let
+				    Raw = Table.PromoteHeaders(Csv.Document(File.Contents(Folder & "timesheet.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv])),
+				    Typed = Table.TransformColumnTypes(Raw, {{"WorkDate", type date}, {"Hours", type number}}, "en-US"),
+				    Blank = Table.ReplaceValue(Typed, "", null, Replacer.ReplaceValue, {"Service", "Language"})
+				in
+				    Blank

@@ -1,0 +1,297 @@
+Date,Type,Item,Quantity,Reference,By
+2026-11-02,Opening,Tomatoes,160,Count,Asha
+2026-11-02,Opening,Onions,100,Count,Asha
+2026-11-02,Opening,Apples,80,Count,Asha
+2026-11-02,Opening,Red Peppers,90,Count,Asha
+2026-11-02,Opening,Chillies,15,Count,Asha
+2026-11-02,Opening,Garlic,10,Count,Asha
+2026-11-02,Opening,Sugar,175,Count,Asha
+2026-11-02,Opening,Sea Salt,15,Count,Asha
+2026-11-02,Opening,Mustard Seed,12,Count,Asha
+2026-11-02,Opening,Smoked Paprika,7,Count,Asha
+2026-11-02,Opening,Cider Vinegar,160,Count,Asha
+2026-11-02,Opening,Olive Oil,45,Count,Asha
+2026-11-02,Opening,Jar 300 ml,2000,Count,Asha
+2026-11-02,Opening,Bottle 250 ml,800,Count,Asha
+2026-11-02,Opening,Lid 63 mm,3000,Count,Asha
+2026-11-02,Opening,Label,2000,Count,Asha
+2026-11-02,Opening,Tomato Chutney,202,Count,Asha
+2026-11-02,Opening,Apple & Onion Chutney,170,Count,Asha
+2026-11-02,Opening,Red Pepper Relish,157,Count,Asha
+2026-11-02,Opening,Chilli Jam,227,Count,Asha
+2026-11-02,Opening,Wholegrain Mustard,151,Count,Asha
+2026-11-02,Opening,Smoky Tomato Sauce,195,Count,Asha
+2026-11-02,Opening,Hot Chilli Sauce,149,Count,Asha
+2026-11-02,Opening,Garlic Oil Dressing,137,Count,Asha
+2026-11-02,Send out,Garlic Oil Dressing,24,SO-1001,Ben
+2026-11-02,Send out,Chilli Jam,12,SO-1002,Ben
+2026-11-02,Send out,Hot Chilli Sauce,60,SO-1003,Ben
+2026-11-02,Send out,Apple & Onion Chutney,24,SO-1004,Ben
+2026-11-02,Send out,Smoky Tomato Sauce,24,SO-1005,Ben
+2026-11-03,Make,Hot Chilli Sauce,144,B-101,Asha
+2026-11-03,Send out,Smoky Tomato Sauce,48,SO-1006,Ben
+2026-11-03,Send out,Hot Chilli Sauce,48,SO-1007,Ben
+2026-11-03,Send out,Tomato Chutney,48,SO-1008,Ben
+2026-11-03,Send out,Wholegrain Mustard,60,SO-1009,Ben
+2026-11-03,Send out,Chilli Jam,12,SO-1010,Ben
+2026-11-04,Make,Smoky Tomato Sauce,168,B-102,Marek
+2026-11-04,Make,Tomato Chutney,168,B-103,Asha
+2026-11-04,Send out,Garlic Oil Dressing,48,SO-1011,Ben
+2026-11-04,Send out,Tomato Chutney,60,SO-1012,Ben
+2026-11-04,Send out,Red Pepper Relish,60,SO-1013,Ben
+2026-11-04,Send out,Apple & Onion Chutney,36,SO-1014,Ben
+2026-11-04,Send out,Wholegrain Mustard,36,SO-1015,Ben
+2026-11-05,Make,Wholegrain Mustard,144,B-104,Marek
+2026-11-05,Make,Red Pepper Relish,144,B-105,Marek
+2026-11-05,Send out,Wholegrain Mustard,48,SO-1016,Ben
+2026-11-05,Send out,Red Pepper Relish,12,SO-1017,Ben
+2026-11-05,Send out,Smoky Tomato Sauce,12,SO-1018,Ben
+2026-11-05,Send out,Chilli Jam,60,SO-1019,Ben
+2026-11-05,Send out,Garlic Oil Dressing,48,SO-1020,Ben
+2026-11-05,Waste,Red Peppers,3,Spoiled,Asha
+2026-11-05,Order,Mustard Seed,14,PO-201,Asha
+2026-11-06,Make,Garlic Oil Dressing,168,B-106,Asha
+2026-11-06,Make,Chilli Jam,192,B-107,Marek
+2026-11-06,Send out,Hot Chilli Sauce,18,SO-1021,Ben
+2026-11-06,Send out,Garlic Oil Dressing,36,SO-1022,Ben
+2026-11-06,Send out,Wholegrain Mustard,36,SO-1023,Ben
+2026-11-06,Send out,Apple & Onion Chutney,48,SO-1024,Ben
+2026-11-06,Send out,Tomato Chutney,24,SO-1025,Ben
+2026-11-06,Order,Chillies,18,PO-202,Asha
+2026-11-09,Receive,Chillies,18,DN-501,Ben
+2026-11-09,Make,Apple & Onion Chutney,192,B-108,Asha
+2026-11-09,Send out,Tomato Chutney,24,SO-1026,Ben
+2026-11-09,Send out,Red Pepper Relish,18,SO-1027,Ben
+2026-11-09,Send out,Wholegrain Mustard,36,SO-1028,Ben
+2026-11-09,Send out,Hot Chilli Sauce,12,SO-1029,Ben
+2026-11-09,Send out,Smoky Tomato Sauce,36,SO-1030,Ben
+2026-11-09,Order,Label,2000,PO-203,Asha
+2026-11-10,Receive,Mustard Seed,14,DN-502,Ben
+2026-11-10,Make,Wholegrain Mustard,120,B-109,Marek
+2026-11-10,Send out,Red Pepper Relish,48,SO-1031,Ben
+2026-11-10,Send out,Tomato Chutney,60,SO-1032,Ben
+2026-11-10,Send out,Chilli Jam,60,SO-1033,Ben
+2026-11-10,Send out,Apple & Onion Chutney,36,SO-1034,Ben
+2026-11-10,Send out,Smoky Tomato Sauce,60,SO-1035,Ben
+2026-11-11,Make,Tomato Chutney,168,B-110,Marek
+2026-11-11,Send out,Red Pepper Relish,12,SO-1036,Ben
+2026-11-11,Send out,Garlic Oil Dressing,18,SO-1037,Ben
+2026-11-11,Send out,Tomato Chutney,24,SO-1038,Ben
+2026-11-11,Send out,Apple & Onion Chutney,18,SO-1039,Ben
+2026-11-11,Send out,Smoky Tomato Sauce,48,SO-1040,Ben
+2026-11-11,Order,Tomatoes,180,PO-204,Asha
+2026-11-12,Make,Smoky Tomato Sauce,96,B-111,Marek
+2026-11-12,Send out,Tomato Chutney,24,SO-1041,Ben
+2026-11-12,Send out,Apple & Onion Chutney,12,SO-1042,Ben
+2026-11-12,Send out,Garlic Oil Dressing,36,SO-1043,Ben
+2026-11-12,Send out,Wholegrain Mustard,60,SO-1044,Ben
+2026-11-12,Send out,Red Pepper Relish,24,SO-1045,Ben
+2026-11-12,Order,Bottle 250 ml,800,PO-205,Asha
+2026-11-13,Receive,Tomatoes,180,DN-503,Ben
+2026-11-13,Send out,Apple & Onion Chutney,12,SO-1046,Ben
+2026-11-13,Send out,Garlic Oil Dressing,18,SO-1047,Ben
+2026-11-13,Send out,Wholegrain Mustard,48,SO-1048,Ben
+2026-11-13,Send out,Red Pepper Relish,60,SO-1049,Ben
+2026-11-13,Send out,Hot Chilli Sauce,18,SO-1050,Ben
+2026-11-16,Receive,Label,2000,DN-504,Ben
+2026-11-16,Make,Red Pepper Relish,144,B-112,Marek
+2026-11-16,Make,Garlic Oil Dressing,96,B-113,Asha
+2026-11-16,Send out,Smoky Tomato Sauce,12,SO-1051,Ben
+2026-11-16,Send out,Red Pepper Relish,36,SO-1052,Ben
+2026-11-16,Send out,Garlic Oil Dressing,24,SO-1053,Ben
+2026-11-16,Send out,Apple & Onion Chutney,12,SO-1054,Ben
+2026-11-16,Send out,Chilli Jam,12,SO-1055,Ben
+2026-11-16,Order,Red Peppers,100,PO-206,Asha
+2026-11-16,Order,Garlic,10,PO-206,Asha
+2026-11-16,Order,Cider Vinegar,160,PO-207,Asha
+2026-11-16,Order,Olive Oil,55,PO-207,Asha
+2026-11-16,Order,Jar 300 ml,1500,PO-208,Asha
+2026-11-16,Order,Lid 63 mm,2600,PO-208,Asha
+2026-11-17,Make,Wholegrain Mustard,96,B-114,Marek
+2026-11-17,Send out,Hot Chilli Sauce,60,SO-1056,Ben
+2026-11-17,Send out,Red Pepper Relish,48,SO-1057,Ben
+2026-11-17,Send out,Smoky Tomato Sauce,36,SO-1058,Ben
+2026-11-17,Send out,Garlic Oil Dressing,36,SO-1059,Ben
+2026-11-17,Send out,Apple & Onion Chutney,24,SO-1060,Ben
+2026-11-17,Order,Mustard Seed,14,PO-209,Asha
+2026-11-18,Receive,Red Peppers,100,DN-505,Ben
+2026-11-18,Receive,Garlic,10,DN-505,Ben
+2026-11-18,Make,Hot Chilli Sauce,120,B-115,Marek
+2026-11-18,Send out,Garlic Oil Dressing,48,SO-1061,Ben
+2026-11-18,Send out,Hot Chilli Sauce,24,SO-1062,Ben
+2026-11-18,Send out,Apple & Onion Chutney,48,SO-1063,Ben
+2026-11-18,Send out,Tomato Chutney,24,SO-1064,Ben
+2026-11-18,Send out,Red Pepper Relish,12,SO-1065,Ben
+2026-11-19,Receive,Bottle 250 ml,800,DN-506,Ben
+2026-11-19,Make,Garlic Oil Dressing,72,B-116,Marek
+2026-11-19,Send out,Tomato Chutney,48,SO-1066,Ben
+2026-11-19,Send out,Wholegrain Mustard,18,SO-1067,Ben
+2026-11-19,Send out,Apple & Onion Chutney,36,SO-1068,Ben
+2026-11-19,Send out,Garlic Oil Dressing,12,SO-1069,Ben
+2026-11-19,Send out,Smoky Tomato Sauce,24,SO-1070,Ben
+2026-11-20,Make,Red Pepper Relish,144,B-117,Asha
+2026-11-20,Send out,Hot Chilli Sauce,36,SO-1071,Ben
+2026-11-20,Send out,Wholegrain Mustard,48,SO-1072,Ben
+2026-11-20,Send out,Smoky Tomato Sauce,60,SO-1073,Ben
+2026-11-20,Send out,Apple & Onion Chutney,48,SO-1074,Ben
+2026-11-20,Send out,Red Pepper Relish,12,SO-1075,Ben
+2026-11-23,Receive,Cider Vinegar,160,DN-507,Ben
+2026-11-23,Receive,Olive Oil,55,DN-507,Ben
+2026-11-23,Receive,Jar 300 ml,1500,DN-508,Ben
+2026-11-23,Receive,Mustard Seed,14,DN-509,Ben
+2026-11-23,Make,Apple & Onion Chutney,192,B-118,Asha
+2026-11-23,Make,Smoky Tomato Sauce,192,B-119,Asha
+2026-11-23,Send out,Smoky Tomato Sauce,36,SO-1076,Ben
+2026-11-23,Send out,Tomato Chutney,60,SO-1077,Ben
+2026-11-23,Send out,Apple & Onion Chutney,60,SO-1078,Ben
+2026-11-23,Send out,Garlic Oil Dressing,12,SO-1079,Ben
+2026-11-23,Send out,Hot Chilli Sauce,18,SO-1080,Ben
+2026-11-23,Order,Onions,110,PO-210,Asha
+2026-11-23,Order,Apples,100,PO-210,Asha
+2026-11-24,Receive,Lid 63 mm,2600,DN-509,Ben
+2026-11-24,Make,Tomato Chutney,144,B-120,Asha
+2026-11-24,Send out,Garlic Oil Dressing,60,SO-1081,Ben
+2026-11-24,Send out,Hot Chilli Sauce,48,SO-1082,Ben
+2026-11-24,Send out,Apple & Onion Chutney,48,SO-1083,Ben
+2026-11-24,Send out,Red Pepper Relish,18,SO-1084,Ben
+2026-11-24,Send out,Tomato Chutney,48,SO-1085,Ben
+2026-11-24,Waste,Apples,2,Spoiled,Asha
+2026-11-25,Receive,Onions,110,DN-510,Ben
+2026-11-25,Receive,Apples,100,DN-510,Ben
+2026-11-25,Make,Garlic Oil Dressing,120,B-121,Asha
+2026-11-25,Make,Hot Chilli Sauce,168,B-122,Marek
+2026-11-25,Send out,Apple & Onion Chutney,18,SO-1086,Ben
+2026-11-25,Send out,Garlic Oil Dressing,60,SO-1087,Ben
+2026-11-25,Send out,Wholegrain Mustard,24,SO-1088,Ben
+2026-11-25,Send out,Hot Chilli Sauce,36,SO-1089,Ben
+2026-11-25,Send out,Tomato Chutney,12,SO-1090,Ben
+2026-11-25,Order,Chillies,15,PO-211,Asha
+2026-11-25,Order,Bottle 250 ml,800,PO-212,Asha
+2026-11-26,Make,Apple & Onion Chutney,168,B-123,Marek
+2026-11-26,Send out,Garlic Oil Dressing,24,SO-1091,Ben
+2026-11-26,Send out,Red Pepper Relish,36,SO-1092,Ben
+2026-11-26,Send out,Hot Chilli Sauce,12,SO-1093,Ben
+2026-11-26,Send out,Apple & Onion Chutney,36,SO-1094,Ben
+2026-11-26,Send out,Tomato Chutney,18,SO-1095,Ben
+2026-11-26,Order,Label,2000,PO-213,Asha
+2026-11-27,Send out,Garlic Oil Dressing,36,SO-1096,Ben
+2026-11-27,Send out,Chilli Jam,36,SO-1097,Ben
+2026-11-27,Send out,Hot Chilli Sauce,48,SO-1098,Ben
+2026-11-27,Send out,Tomato Chutney,48,SO-1099,Ben
+2026-11-27,Send out,Red Pepper Relish,48,SO-1100,Ben
+2026-11-30,Receive,Chillies,15,DN-511,Ben
+2026-11-30,Make,Garlic Oil Dressing,120,B-124,Asha
+2026-11-30,Make,Tomato Chutney,168,B-125,Marek
+2026-11-30,Send out,Tomato Chutney,48,SO-1101,Ben
+2026-11-30,Send out,Smoky Tomato Sauce,60,SO-1102,Ben
+2026-11-30,Send out,Red Pepper Relish,18,SO-1103,Ben
+2026-11-30,Send out,Wholegrain Mustard,12,SO-1104,Ben
+2026-11-30,Send out,Garlic Oil Dressing,18,SO-1105,Ben
+2026-11-30,Order,Tomatoes,170,PO-214,Asha
+2026-11-30,Order,Sugar,150,PO-215,Asha
+2026-11-30,Correct,Label,-35,Stock count,Asha
+2026-11-30,Correct,Sugar,2.5,Stock count,Asha
+2026-12-01,Receive,Label,2000,DN-512,Ben
+2026-12-01,Make,Wholegrain Mustard,120,B-126,Marek
+2026-12-01,Send out,Wholegrain Mustard,36,SO-1106,Ben
+2026-12-01,Send out,Hot Chilli Sauce,60,SO-1107,Ben
+2026-12-01,Send out,Red Pepper Relish,18,SO-1108,Ben
+2026-12-01,Send out,Smoky Tomato Sauce,18,SO-1109,Ben
+2026-12-01,Send out,Tomato Chutney,24,SO-1110,Ben
+2026-12-02,Make,Hot Chilli Sauce,120,B-127,Marek
+2026-12-02,Make,Red Pepper Relish,144,B-128,Marek
+2026-12-02,Send out,Chilli Jam,18,SO-1111,Ben
+2026-12-02,Send out,Hot Chilli Sauce,48,SO-1112,Ben
+2026-12-02,Send out,Wholegrain Mustard,36,SO-1113,Ben
+2026-12-02,Send out,Apple & Onion Chutney,24,SO-1114,Ben
+2026-12-02,Send out,Tomato Chutney,24,SO-1115,Ben
+2026-12-03,Receive,Bottle 250 ml,800,DN-513,Ben
+2026-12-03,Receive,Tomatoes,170,DN-514,Ben
+2026-12-03,Send out,Chilli Jam,12,SO-1116,Ben
+2026-12-03,Send out,Red Pepper Relish,36,SO-1117,Ben
+2026-12-03,Send out,Apple & Onion Chutney,18,SO-1118,Ben
+2026-12-03,Send out,Garlic Oil Dressing,48,SO-1119,Ben
+2026-12-03,Send out,Tomato Chutney,36,SO-1120,Ben
+2026-12-04,Receive,Sugar,150,DN-515,Ben
+2026-12-04,Send out,Garlic Oil Dressing,48,SO-1121,Ben
+2026-12-04,Send out,Red Pepper Relish,12,SO-1122,Ben
+2026-12-04,Send out,Hot Chilli Sauce,60,SO-1123,Ben
+2026-12-04,Send out,Tomato Chutney,24,SO-1124,Ben
+2026-12-04,Send out,Wholegrain Mustard,60,SO-1125,Ben
+2026-12-07,Make,Garlic Oil Dressing,120,B-129,Asha
+2026-12-07,Make,Wholegrain Mustard,48,B-130,Marek
+2026-12-07,Send out,Red Pepper Relish,18,SO-1126,Ben
+2026-12-07,Send out,Garlic Oil Dressing,18,SO-1127,Ben
+2026-12-07,Send out,Hot Chilli Sauce,48,SO-1128,Ben
+2026-12-07,Send out,Apple & Onion Chutney,36,SO-1129,Ben
+2026-12-07,Send out,Tomato Chutney,18,SO-1130,Ben
+2026-12-07,Order,Mustard Seed,14,PO-216,Asha
+2026-12-07,Order,Olive Oil,55,PO-217,Asha
+2026-12-08,Make,Hot Chilli Sauce,192,B-131,Marek
+2026-12-08,Make,Tomato Chutney,168,B-132,Asha
+2026-12-08,Send out,Tomato Chutney,60,SO-1131,Ben
+2026-12-08,Send out,Chilli Jam,24,SO-1132,Ben
+2026-12-08,Send out,Apple & Onion Chutney,12,SO-1133,Ben
+2026-12-08,Send out,Wholegrain Mustard,60,SO-1134,Ben
+2026-12-08,Send out,Hot Chilli Sauce,18,SO-1135,Ben
+2026-12-08,Order,Chillies,15,PO-218,Asha
+2026-12-08,Order,Garlic,11,PO-218,Asha
+2026-12-08,Order,Sea Salt,20,PO-219,Asha
+2026-12-08,Order,Lid 63 mm,2600,PO-220,Asha
+2026-12-08,Receive,Suger,50,DN-900,Ben
+2026-12-09,Make,Apple & Onion Chutney,144,B-133,Marek
+2026-12-09,Send out,Red Pepper Relish,12,SO-1136,Ben
+2026-12-09,Send out,Smoky Tomato Sauce,12,SO-1137,Ben
+2026-12-09,Send out,Hot Chilli Sauce,48,SO-1138,Ben
+2026-12-09,Send out,Chilli Jam,18,SO-1139,Ben
+2026-12-09,Send out,Garlic Oil Dressing,18,SO-1140,Ben
+2026-12-09,Order,Jar 300 ml,1600,PO-221,Asha
+,Send out,Chilli Jam,24,SO-9001,Ben
+2026-12-10,Receive,Garlic,11,DN-515,Ben
+2026-12-10,Make,Chilli Jam,144,B-134,Marek
+2026-12-10,Send out,Garlic Oil Dressing,24,SO-1141,Ben
+2026-12-10,Send out,Tomato Chutney,18,SO-1142,Ben
+2026-12-10,Send out,Apple & Onion Chutney,12,SO-1143,Ben
+2026-12-10,Send out,Chilli Jam,18,SO-1144,Ben
+2026-12-10,Send out,Smoky Tomato Sauce,60,SO-1145,Ben
+2026-12-10,Order,Red Peppers,75,PO-222,Asha
+2026-12-10,Waste,Onions,-3,Spoiled,Asha
+2026-12-11,Receive,Mustard Seed,14,DN-516,Ben
+2026-12-11,Receive,Chillies,15,DN-517,Ben
+2026-12-11,Make,Wholegrain Mustard,144,B-135,Asha
+2026-12-11,Make,Smoky Tomato Sauce,192,B-136,Asha
+2026-12-11,Send out,Hot Chilli Sauce,18,SO-1146,Ben
+2026-12-11,Send out,Garlic Oil Dressing,18,SO-1147,Ben
+2026-12-11,Send out,Red Pepper Relish,18,SO-1148,Ben
+2026-12-11,Send out,Wholegrain Mustard,36,SO-1149,Ben
+2026-12-11,Send out,Smoky Tomato Sauce,36,SO-1150,Ben
+2026-12-11,Send out,Smoky Tomato Sauce,36,SO-1150,Ben
+2026-12-11,Order,Cider Vinegar,160,PO-223,Asha
+2026-12-14,Receive,Olive Oil,55,DN-518,Ben
+2026-12-14,Receive,Sea Salt,20,DN-519,Ben
+2026-12-14,Receive,Red Peppers,75,DN-520,Ben
+2026-12-14,Make,Tomato Chutney,144,W51-1,Marek
+2026-12-14,Make,Chilli Jam,120,W51-2,Marek
+2026-12-14,Send out,Red Pepper Relish,48,SO-1151,Ben
+2026-12-14,Send out,Garlic Oil Dressing,24,SO-1152,Ben
+2026-12-14,Send out,Hot Chilli Sauce,48,SO-1153,Ben
+2026-12-14,Send out,Chilli Jam,18,SO-1154,Ben
+2026-12-14,Send out,Apple & Onion Chutney,60,SO-1155,Ben
+2026-12-14,Order,Tomatoes,150,PO-224,Asha
+2026-12-14,Order,Label,2000,PO-225,Asha
+2026-12-15,Make,Smoky Tomato Sauce,96,W51-3,Marek
+2026-12-15,Send out,Wholegrain Mustard,24,SO-1156,Ben
+2026-12-15,Send out,Red Pepper Relish,48,SO-1157,Ben
+2026-12-15,Send out,Tomato Chutney,48,SO-1158,Ben
+2026-12-15,Send out,Garlic Oil Dressing,12,SO-1159,Ben
+2026-12-15,Send out,Smoky Tomato Sauce,12,SO-1160,Ben
+2026-12-15,Make,Label,48,B-900,Marek
+2026-12-16,Receive,Lid 63 mm,2600,DN-521,Ben
+2026-12-16,Receive,Jar 300 ml,1600,DN-522,Ben
+2026-12-16,Receive,Cider Vinegar,160,DN-523,Ben
+2026-12-16,Receive,Tomatoes,150,DN-524,Ben
+2026-12-16,Send out,Smoky Tomato Sauce,12,SO-1161,Ben
+2026-12-16,Send out,Hot Chilli Sauce,48,SO-1162,Ben
+2026-12-16,Send out,Chilli Jam,60,SO-1163,Ben
+2026-12-16,Send out,Red Pepper Relish,12,SO-1164,Ben
+2026-12-16,Send out,Garlic Oil Dressing,12,SO-1165,Ben

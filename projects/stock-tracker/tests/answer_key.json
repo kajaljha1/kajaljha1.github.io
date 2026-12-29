@@ -1,0 +1,225 @@
+{
+ "today": "2026-12-16",
+ "entries": 296,
+ "clean_entries": 291,
+ "left_out": 4,
+ "possible_repeats": 1,
+ "items": {
+  "Tomatoes": {
+   "on_hand": 180.96,
+   "on_order": 0.0,
+   "used_28": 310.08,
+   "plan_need": 23.04,
+   "plan_short": 0,
+   "value": 289.54,
+   "order_or_make": 0
+  },
+  "Onions": {
+   "on_hand": 38.16,
+   "on_order": 0.0,
+   "used_28": 111.36,
+   "plan_need": 15.36,
+   "plan_short": 0,
+   "value": 34.34,
+   "order_or_make": 90
+  },
+  "Apples": {
+   "on_hand": 38.8,
+   "on_order": 0.0,
+   "used_28": 100.8,
+   "plan_need": 24.0,
+   "plan_short": 0,
+   "value": 54.32,
+   "order_or_make": 90
+  },
+  "Red Peppers": {
+   "on_hand": 86.32,
+   "on_order": 0.0,
+   "used_28": 92.16,
+   "plan_need": 20.16,
+   "plan_short": 0,
+   "value": 241.7,
+   "order_or_make": 0
+  },
+  "Chillies": {
+   "on_hand": 12.12,
+   "on_order": 0.0,
+   "used_28": 31.92,
+   "plan_need": 7.2,
+   "plan_short": 0,
+   "value": 78.78,
+   "order_or_make": 16
+  },
+  "Garlic": {
+   "on_hand": 13.72,
+   "on_order": 0.0,
+   "used_28": 10.56,
+   "plan_need": 2.4,
+   "plan_short": 0,
+   "value": 71.34,
+   "order_or_make": 0
+  },
+  "Sugar": {
+   "on_hand": 137.42,
+   "on_order": 0.0,
+   "used_28": 116.16,
+   "plan_need": 13.44,
+   "plan_short": 0,
+   "value": 151.16,
+   "order_or_make": 0
+  },
+  "Sea Salt": {
+   "on_hand": 23.696,
+   "on_order": 0.0,
+   "used_28": 6.648,
+   "plan_need": 1.464,
+   "plan_short": 0,
+   "value": 30.8,
+   "order_or_make": 0
+  },
+  "Mustard Seed": {
+   "on_hand": 4.176,
+   "on_order": 0.0,
+   "used_28": 23.856,
+   "plan_need": 8.88,
+   "plan_short": 4.704,
+   "value": 20.04,
+   "order_or_make": 20
+  },
+  "Smoked Paprika": {
+   "on_hand": 4.024,
+   "on_order": 0.0,
+   "used_28": 1.92,
+   "plan_need": 0.096,
+   "plan_short": 0,
+   "value": 46.28,
+   "order_or_make": 0
+  },
+  "Cider Vinegar": {
+   "on_hand": 191.52,
+   "on_order": 0.0,
+   "used_28": 170.4,
+   "plan_need": 37.2,
+   "plan_short": 0,
+   "value": 335.16,
+   "order_or_make": 0
+  },
+  "Olive Oil": {
+   "on_hand": 60.32,
+   "on_order": 0.0,
+   "used_28": 59.04,
+   "plan_need": 11.88,
+   "plan_short": 0,
+   "value": 434.3,
+   "order_or_make": 0
+  },
+  "Jar 300 ml": {
+   "on_hand": 1740.0,
+   "on_order": 0.0,
+   "used_28": 1992.0,
+   "plan_need": 336.0,
+   "plan_short": 0,
+   "value": 661.2,
+   "order_or_make": 0
+  },
+  "Bottle 250 ml": {
+   "on_hand": 216.0,
+   "on_order": 0.0,
+   "used_28": 1392.0,
+   "plan_need": 264.0,
+   "plan_short": 48.0,
+   "value": 90.72,
+   "order_or_make": 1100
+  },
+  "Lid 63 mm": {
+   "on_hand": 2656.0,
+   "on_order": 0.0,
+   "used_28": 3384.0,
+   "plan_need": 600.0,
+   "plan_short": 0,
+   "value": 239.04,
+   "order_or_make": 0
+  },
+  "Label": {
+   "on_hand": 421.0,
+   "on_order": 2000.0,
+   "used_28": 3384.0,
+   "plan_need": 600.0,
+   "plan_short": 179.0,
+   "value": 25.26,
+   "order_or_make": 0
+  },
+  "Tomato Chutney": {
+   "on_hand": 340.0,
+   "on_order": 0.0,
+   "used_28": 534.0,
+   "plan_need": 0.0,
+   "plan_short": 0,
+   "value": 367.2,
+   "order_or_make": 0
+  },
+  "Apple & Onion Chutney": {
+   "on_hand": 188.0,
+   "on_order": 120.0,
+   "used_28": 408.0,
+   "plan_need": 0.0,
+   "plan_short": 0,
+   "value": 201.16,
+   "order_or_make": 0
+  },
+  "Red Pepper Relish": {
+   "on_hand": 49.0,
+   "on_order": 96.0,
+   "used_28": 354.0,
+   "plan_need": 0.0,
+   "plan_short": 0,
+   "value": 63.7,
+   "order_or_make": 0
+  },
+  "Chilli Jam": {
+   "on_hand": 323.0,
+   "on_order": 0.0,
+   "used_28": 204.0,
+   "plan_need": 0.0,
+   "plan_short": 0,
+   "value": 419.9,
+   "order_or_make": 0
+  },
+  "Wholegrain Mustard": {
+   "on_hand": 145.0,
+   "on_order": 120.0,
+   "used_28": 354.0,
+   "plan_need": 0.0,
+   "plan_short": 0,
+   "value": 158.05,
+   "order_or_make": 0
+  },
+  "Smoky Tomato Sauce": {
+   "on_hand": 297.0,
+   "on_order": 24.0,
+   "used_28": 366.0,
+   "plan_need": 0.0,
+   "plan_short": 0,
+   "value": 344.52,
+   "order_or_make": 0
+  },
+  "Hot Chilli Sauce": {
+   "on_hand": 59.0,
+   "on_order": 144.0,
+   "used_28": 594.0,
+   "plan_need": 0.0,
+   "plan_short": 0,
+   "value": 71.39,
+   "order_or_make": 0
+  },
+  "Garlic Oil Dressing": {
+   "on_hand": 53.0,
+   "on_order": 96.0,
+   "used_28": 444.0,
+   "plan_need": 0.0,
+   "plan_short": 0,
+   "value": 84.27,
+   "order_or_make": 0
+  }
+ }
+}

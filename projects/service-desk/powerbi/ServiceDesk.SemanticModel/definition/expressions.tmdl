@@ -1,0 +1,26 @@
+expression Folder = "C:\Users\Public\ServiceDesk\source_data\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+
+expression CleanRequests =
+		let
+		    Raw = Table.PromoteHeaders(Csv.Document(File.Contents(Folder & "requests.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv])),
+		    // the export mixes 2026-06-03 and 03/06/2026
+		    ToDate = (t) => if t = "" then null else if Text.Contains(t, "-") then Date.FromText(t, [Format = "yyyy-MM-dd"]) else Date.FromText(t, [Format = "dd/MM/yyyy"]),
+		    Dates = Table.TransformColumns(Raw, {{"Received", ToDate, type nullable date}, {"Completed", ToDate, type nullable date}, {"Documents", Number.FromText, Int64.Type},
+		        {"Service", each Text.Upper(Text.Start(Text.Trim(_), 1)) & Text.Lower(Text.Middle(Text.Trim(_), 1)), type text},
+		        {"Language", each if Text.StartsWith(Text.Lower(Text.Trim(_)), "non") then "Non-English" else "English", type text}}),
+		    Names = Table.ReplaceValue(Dates, "Nda check", "NDA check", Replacer.ReplaceValue, {"Service"}),
+		    // an exact repeat is the same request exported twice
+		    Once = Table.Distinct(Names, {"RequestID"}),
+		    Status = Table.AddColumn(Once, "Status", each if [Completed] = null then "Open" else if [Completed] < [Received] then "Check dates" else "Done", type text),
+		    Priced = Table.NestedJoin(Status, {"Service", "Language"}, Prices, {"Service", "Language"}, "P", JoinKind.LeftOuter),
+		    Price = Table.ExpandTableColumn(Priced, "P", {"PricePerDocument"}),
+		    Fee = Table.AddColumn(Price, "Fee", each if [PricePerDocument] = null then 0 else [PricePerDocument] * [Documents], type number)
+		in
+		    Fee
+
+expression Prices =
+		let
+		    Raw = Table.PromoteHeaders(Csv.Document(File.Contents(Folder & "price_list.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]))
+		in
+		    Table.TransformColumnTypes(Raw, {{"PricePerDocument", type number}}, "en-US")
+

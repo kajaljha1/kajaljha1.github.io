@@ -1,0 +1,45 @@
+table 'Data Check'
+
+	column CheckNo
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: CheckNo
+
+	column CheckName
+		dataType: string
+		summarizeBy: none
+		sourceColumn: CheckName
+
+	column Found
+		dataType: int64
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: Found
+
+	column Treatment
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Treatment
+
+	column Result
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Result
+
+	partition 'Data Check' = m
+		mode: import
+		source =
+				let
+				    Rows = Table.RowCount(Table.PromoteHeaders(Csv.Document(File.Contents(Folder & "requests.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]))),
+				    Kept = Table.RowCount(CleanRequests),
+				    Bad = Table.RowCount(Table.SelectRows(CleanRequests, each [Status] = "Check dates")),
+				    NoPrice = Table.RowCount(Table.SelectRows(CleanRequests, each [PricePerDocument] = null)),
+				    NoDate = Table.RowCount(Table.SelectRows(CleanRequests, each [Received] = null)),
+				    Out = #table(type table [CheckNo = Int64.Type, CheckName = text, Found = Int64.Type, Treatment = text, Result = text], {
+				        {1, "Rows in the export", Rows, "Every row is read", "OK"},
+				        {2, "Requests exported twice", Rows - Kept, "Counted once", if Rows = Kept then "OK" else "Handled"},
+				        {3, "Requests with no received date", NoDate, "Would need a person to decide", if NoDate = 0 then "OK" else "Look"},
+				        {4, "Requests finished before they arrived", Bad, "Counted as received, left out of turnaround and fees", if Bad = 0 then "OK" else "Look"},
+				        {5, "Requests for a service with no price", NoPrice, "Counted, with a fee of 0", if NoPrice = 0 then "OK" else "Look"}})
+				in
+				    Out

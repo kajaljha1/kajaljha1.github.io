@@ -1,0 +1,89 @@
+table KPI
+
+	/// Requests that arrived in the period
+	measure 'Received' = COUNTROWS(Requests)
+		formatString: #,0
+
+	/// Requests finished in the period, whenever they arrived
+	measure 'Completed' = CALCULATE(COUNTROWS(Requests), Requests[Status] = "Done", USERELATIONSHIP(Requests[Completed], 'Date'[Date]))
+		formatString: #,0
+
+	/// Requests that arrived in the period and are finished
+	measure 'Finished' = CALCULATE(COUNTROWS(Requests), Requests[Status] = "Done")
+		formatString: #,0
+
+	/// Finished within two working days
+	measure 'On Time' = CALCULATE(COUNTROWS(Requests), Requests[Status] = "Done", Requests[Working Days] <= 2)
+		formatString: #,0
+
+	/// By the date the request arrived
+	measure 'On Time %' = DIVIDE([On Time], [Finished])
+		formatString: 0.0%
+
+	/// Agreed service level. Blank where nothing arrived
+	measure 'Target' = IF([Received] > 0, 0.95)
+		formatString: 0.0%
+
+	measure 'Late' = [Finished] - [On Time]
+		formatString: #,0
+
+	/// Average working days to finish
+	measure 'Average Days' = AVERAGE(Requests[Working Days])
+		formatString: 0.0
+
+	/// Work still open on the last day of the period
+	measure 'Open at End' = VAR e = MAX('Date'[Date]) RETURN CALCULATE(COUNTROWS(Requests), REMOVEFILTERS('Date'), Requests[Received] <= e, Requests[Status] <> "Check dates", ISBLANK(Requests[Completed]) || Requests[Completed] > e) + 0
+		formatString: #,0
+
+	/// Price list fee for requests finished in the period
+	measure 'Fees' = CALCULATE(SUM(Requests[Fee]), Requests[Status] = "Done", USERELATIONSHIP(Requests[Completed], 'Date'[Date]))
+		formatString: \$#,0;-\$#,0;\$0
+
+	measure 'Hours' = SUM('Time'[Hours])
+		formatString: #,0
+
+	measure 'Production Hours' = CALCULATE([Hours], KEEPFILTERS('Time'[Task] = "Production"))
+		formatString: #,0
+
+	/// Share of working time spent on requests
+	measure 'Production %' = DIVIDE([Production Hours], [Hours])
+		formatString: 0.0%
+
+	/// Average for one person
+	measure 'Hours per Day' = DIVIDE([Hours], COUNTROWS(SUMMARIZE('Time', 'Time'[Person], 'Time'[WorkDate])))
+		formatString: 0.0
+
+	/// Fees for each hour of production
+	measure 'Fee per Hour' = DIVIDE([Fees], [Production Hours])
+		formatString: \$0.00
+
+	measure 'Done by Person' = CALCULATE(COUNTROWS(Requests), Requests[Status] = "Done", USERELATIONSHIP(Requests[Completed], 'Date'[Date]), TREATAS(VALUES('Time'[Person]), Requests[CompletedBy]))
+		formatString: #,0
+
+	measure 'On Time Colour' = IF([On Time %] < 0.95, "#C0392B", "#257DE0")
+
+	measure 'On Time Note' = VAR g = ([On Time %] - 0.95) * 100 RETURN IF(g >= 0, "Meets the 95% target", FORMAT(-g, "0.0") & " points below the 95% target")
+
+	measure 'Late Note' = VAR L = ADDCOLUMNS(VALUES('Language'[Language]), "@n", [Late]) VAR t = TOPN(1, L, [@n]) RETURN FORMAT(DIVIDE(MAXX(t, [@n]), [Late]), "0%") & " of them: " & MAXX(t, 'Language'[Language])
+
+	measure 'Days Note' = "The average hides the late ones"
+
+	measure 'Open Note' = "On " & FORMAT(MAX('Date'[Date]), "d mmm yyyy")
+
+	measure 'Fee Note' = VAR f = CALCULATE([Fee per Hour], 'Language'[Language] = "Non-English") RETURN IF(ISBLANK(f), "English requests only", "Non-English: " & FORMAT(f, "$0.00", "en-US"))
+
+	measure 'Period' = FORMAT(MIN('Date'[Date]), "mmm yyyy") & IF(DATEDIFF(MIN('Date'[Date]), MAX('Date'[Date]), MONTH) > 0, " to " & FORMAT(MAX('Date'[Date]), "mmm yyyy"))
+
+	column Hidden
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Hidden
+
+	partition KPI = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [Hidden = text], {})
+				in
+				    Source

@@ -1,0 +1,10 @@
+expression Server = "localhost\SQLEXPRESS" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 1abf7b33-ef2b-4baa-b1f6-3c915ab76fb2
+
+	annotation PBI_ResultType = Text
+
+expression Database = "ProductProfitDemo" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 2429382a-80f3-45c1-bb79-bf39c1851465
+
+	annotation PBI_ResultType = Text
+

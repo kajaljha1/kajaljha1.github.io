@@ -1,0 +1,49 @@
+table Ads
+	lineageTag: 5d00cc22-d5a0-4c35-8919-fd276ec0cfb1
+
+	column Date
+		dataType: dateTime
+		isHidden
+		formatString: Long Date
+		lineageTag: 1e410657-bbb8-4e74-a26e-64bb8f11af30
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column ProductKey
+		dataType: int64
+		isHidden
+		lineageTag: a0b6feee-14b8-4b07-96d6-83b5f26f3eef
+		summarizeBy: none
+		sourceColumn: ProductKey
+
+	column ChannelKey
+		dataType: int64
+		isHidden
+		lineageTag: aaf7406e-b5ad-4229-a446-3dabfa505bf4
+		summarizeBy: none
+		sourceColumn: ChannelKey
+
+	column Campaign
+		dataType: string
+		lineageTag: b0310b84-b016-4f97-bc3c-f186152c87cc
+		summarizeBy: none
+		sourceColumn: Campaign
+
+	column AdSpend
+		dataType: double
+		isHidden
+		lineageTag: 7214934f-c203-4bc8-b21c-82290eff7ddb
+		summarizeBy: none
+		sourceColumn: AdSpend
+
+	partition Ads = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database(Server, Database),
+				    View = Source{[Schema="rpt", Item="Ads"]}[Data]
+				in
+				    View
+

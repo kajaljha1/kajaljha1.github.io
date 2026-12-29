@@ -1,0 +1,128 @@
+table KPI
+	lineageTag: 6d3fb7ef-4142-42e5-9e3e-9211ed226f51
+
+	/// Sales after discounts and refunds
+	measure 'Net Sales' = SUM(Sales[SalesBeforeRefunds]) - SUM(Refunds[RefundAmount])
+		formatString: \$#,0;-\$#,0;\$0
+		lineageTag: b2f8fb31-fb52-4e33-a2bf-c655647ae931
+
+	/// Cost on the day of sale, less goods returned to stock
+	measure 'Product Cost' = SUM(Sales[ProductCost]) - SUM(Refunds[CostRecovered])
+		formatString: \$#,0;-\$#,0;\$0
+		lineageTag: 01ebc033-f827-44fe-82c9-921634d940cb
+
+	/// Marketplace commission and card fees, shared across the order lines by value
+	measure 'Channel Fees' = SUM(Sales[ChannelFee])
+		formatString: \$#,0;-\$#,0;\$0
+		lineageTag: 3a7d141e-86b3-4e69-8c54-e286c37f3caf
+
+	/// Shipping paid, shared across the order lines by value
+	measure Shipping = SUM(Sales[ShippingCost])
+		formatString: \$#,0;-\$#,0;\$0
+		lineageTag: 14d4f195-8254-4c19-9886-8e7472cfd3e5
+
+	/// Ad spend, including brand ads that belong to no product
+	measure 'Ad Spend' = SUM(Ads[AdSpend])
+		formatString: \$#,0;-\$#,0;\$0
+		lineageTag: 92ca9c50-1663-4d8f-ad60-638c7f5c85eb
+
+	/// Profit after ads, before overheads
+	measure Profit = [Net Sales] - [Product Cost] - [Channel Fees] - [Shipping] - [Ad Spend]
+		formatString: \$#,0;-\$#,0;\$0
+		lineageTag: b635ea8d-edd6-4d9c-9543-db4b5cf8ea5b
+
+	measure 'Profit Margin' = DIVIDE([Profit], [Net Sales])
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 1c9400c2-fa19-463f-9d93-dae59ecc1882
+
+	/// Refunds paid as a share of sales before refunds
+	measure 'Refund Rate' = DIVIDE(SUM(Refunds[RefundAmount]), SUM(Sales[SalesBeforeRefunds]))
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: e495654f-fe08-48c5-97ae-a785c72fc9cc
+
+	measure 'Ads % of Sales' = DIVIDE([Ad Spend], [Net Sales])
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 6e3b23fd-1b98-4af0-9717-610fa015e252
+
+	measure Units = SUM(Sales[Units])
+		formatString: #,0
+		lineageTag: 8f027619-fc9a-4da1-a1f7-981a6174da70
+
+	measure Orders = DISTINCTCOUNT(Sales[OrderID])
+		formatString: #,0
+		lineageTag: a04f0cc3-8597-4ce5-84d6-1328639e9859
+
+	/// Same months last year. The date table stops at the last month with data
+	measure 'Net Sales LY' = CALCULATE([Net Sales], SAMEPERIODLASTYEAR('Date'[Date]))
+		formatString: \$#,0;-\$#,0;\$0
+		lineageTag: c8f6315c-17a0-40b6-9a6a-621353b975ad
+
+	/// Same months last year
+	measure 'Profit LY' = CALCULATE([Profit], SAMEPERIODLASTYEAR('Date'[Date]))
+		formatString: \$#,0;-\$#,0;\$0
+		lineageTag: 041b4323-883b-4fd5-ab70-0c631bfb37bc
+
+	measure 'Profit Margin LY' = DIVIDE([Profit LY], [Net Sales LY])
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 237d5635-3022-4a07-b7e2-ff4b45eb28ce
+
+	measure 'Refund Rate LY' = CALCULATE([Refund Rate], SAMEPERIODLASTYEAR('Date'[Date]))
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 431d6b68-134d-4b1a-8f6c-0274bac5ec3c
+
+	/// Listed products with a loss in the selected period
+	measure 'Products Losing Money' = COUNTROWS(FILTER(CALCULATETABLE(VALUES(Product[Product]), KEEPFILTERS(NOT Product[Category] IN { "Not a product", "Unknown code" })), [Profit] < 0)) + 0
+		formatString: #,0
+		lineageTag: 4123df64-0e72-4a83-b625-24633d7a6358
+
+	/// Thin margin means under 15%
+	measure Status = IF(ISBLANK([Net Sales]), BLANK(), IF([Profit] < 0, "Loses money", IF([Profit Margin] < 0.15, "Thin margin", "Healthy")))
+		lineageTag: 3f8a112a-5a99-4228-a29a-0d8481be3021
+
+	measure 'Profit Colour' = IF([Profit] < 0, "#C0392B", IF([Profit Margin] < 0.15, "#E08A1E", "#257DE0"))
+		lineageTag: bc362722-9052-4525-9d9a-f05392ab9eea
+
+	measure 'Share of Sales' = SWITCH(SELECTEDVALUE('Cost Type'[Part]), "Product cost", DIVIDE([Product Cost], [Net Sales]), "Channel fees", DIVIDE([Channel Fees], [Net Sales]), "Shipping", DIVIDE([Shipping], [Net Sales]), "Ads", [Ads % of Sales], "Profit after ads", [Profit Margin])
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 96357536-71c2-4328-a6e2-446d4c6e4fc6
+
+	measure 'Share of Sales LY' = CALCULATE([Share of Sales], SAMEPERIODLASTYEAR('Date'[Date]))
+		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: e06328e6-7e6b-4489-a52d-25a576f1ccb4
+
+	measure 'Sales Note' = VAR ThisYear = [Net Sales] VAR LastYear = [Net Sales LY] RETURN IF(ISBLANK(LastYear) || LastYear <= 0, "No earlier year to compare", FORMAT(ThisYear / LastYear - 1, "+0.0%;-0.0%") & " on same months last year")
+		lineageTag: e6971b6b-8ac8-495e-8d1d-4081f897473d
+
+	measure 'Profit Note' = IF([Profit] < 0 && NOT ISBLANK([Profit LY]), "Was " & FORMAT([Profit LY], "$#,0;-$#,0", "en-US") & " in same months last year", VAR ThisYear = [Profit] VAR LastYear = [Profit LY] RETURN IF(ISBLANK(LastYear) || LastYear <= 0, "No earlier year to compare", FORMAT(ThisYear / LastYear - 1, "+0.0%;-0.0%") & " on same months last year"))
+		lineageTag: e5189126-b3bc-41f7-9053-20166e0f330b
+
+	measure 'Margin Note' = IF(ISBLANK([Net Sales LY]), "No earlier year to compare", "Was " & FORMAT([Profit Margin LY], "0.0%") & " in same months last year")
+		lineageTag: 5b586280-831c-44d3-a5ab-9fcff7d9dd5c
+
+	measure 'Refund Note' = IF(ISBLANK([Net Sales LY]), "No earlier year to compare", "Was " & FORMAT([Refund Rate LY], "0.0%") & " in same months last year")
+		lineageTag: cebe4e74-5623-4180-b3d3-c7230807ed8f
+
+	measure 'Loss Note' = VAR Worst = TOPN(1, CALCULATETABLE(VALUES(Product[Product]), KEEPFILTERS(NOT Product[Category] IN { "Not a product", "Unknown code" })), [Profit], ASC) RETURN IF([Products Losing Money] = 0, "No product is losing money", "Worst: " & CONCATENATEX(Worst, Product[Product], ", "))
+		lineageTag: 1af19cc3-fce7-440b-95de-e0ad0f4e131b
+
+	measure Period = FORMAT(MIN('Date'[Date]), "mmm yyyy") & " to " & FORMAT(MAX('Date'[Date]), "mmm yyyy")
+		lineageTag: cc250778-42c2-462e-bc7f-9b30fbb1b794
+
+	measure 'Checks Result' = VAR Bad = COUNTROWS(FILTER('Data Check', 'Data Check'[Result] <> "OK")) + 0 RETURN IF(Bad = 0, "All " & COUNTROWS('Data Check') & " data checks passed", Bad & " data checks need attention")
+		lineageTag: 3cf97cde-cc07-4229-8659-9a188b166bf9
+
+	column Hidden
+		dataType: string
+		isHidden
+		lineageTag: 8aeebfcd-09fe-479d-ad58-3454e49daad0
+		summarizeBy: none
+		sourceColumn: Hidden
+
+	partition KPI = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [Hidden = text], {})
+				in
+				    Source
+

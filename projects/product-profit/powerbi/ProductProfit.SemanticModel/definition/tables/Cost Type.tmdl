@@ -1,0 +1,26 @@
+/// Small helper table for the chart "Where each dollar of sales goes"
+table 'Cost Type'
+	lineageTag: 1f172f7a-0829-43e5-bd81-a0b3cd8976e8
+
+	column Part
+		dataType: string
+		lineageTag: aa5479ce-c6d0-4a77-a4f7-ed1bacb3eb99
+		summarizeBy: none
+		sourceColumn: Part
+		sortByColumn: Order
+
+	column Order
+		dataType: int64
+		isHidden
+		lineageTag: 562cdb40-6c48-482c-a06c-9baa7f27508a
+		summarizeBy: none
+		sourceColumn: Order
+
+	partition 'Cost Type' = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [Part = text, Order = Int64.Type], {{"Product cost", 1}, {"Channel fees", 2}, {"Shipping", 3}, {"Ads", 4}, {"Profit after ads", 5}})
+				in
+				    Source
+

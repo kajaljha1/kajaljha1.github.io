@@ -1,0 +1,198 @@
+{
+ "total": {
+  "received": 6377,
+  "done": 6295,
+  "on_time": 5827,
+  "days": 6861
+ },
+ "months": {
+  "2026-06": {
+   "received": 1049,
+   "done": 1049,
+   "on_time": 998,
+   "days": 1013
+  },
+  "2026-07": {
+   "received": 1079,
+   "done": 1077,
+   "on_time": 1030,
+   "days": 1084
+  },
+  "2026-08": {
+   "received": 914,
+   "done": 911,
+   "on_time": 863,
+   "days": 893
+  },
+  "2026-09": {
+   "received": 1047,
+   "done": 1047,
+   "on_time": 979,
+   "days": 1133
+  },
+  "2026-10": {
+   "received": 1187,
+   "done": 1186,
+   "on_time": 1043,
+   "days": 1503
+  },
+  "2026-11": {
+   "received": 1101,
+   "done": 1025,
+   "on_time": 914,
+   "days": 1235
+  }
+ },
+ "languages": {
+  "English": {
+   "received": 5187,
+   "done": 5143,
+   "on_time": 5018,
+   "days": 4404
+  },
+  "Non-English": {
+   "received": 1190,
+   "done": 1152,
+   "on_time": 809,
+   "days": 2457
+  }
+ },
+ "services": {
+  "Amendment filing|English": {
+   "received": 697,
+   "done": 695,
+   "on_time": 682,
+   "days": 598
+  },
+  "Amendment filing|Non-English": {
+   "received": 155,
+   "done": 151,
+   "on_time": 112,
+   "days": 310
+  },
+  "Board minutes|English": {
+   "received": 9,
+   "done": 9,
+   "on_time": 9,
+   "days": 8
+  },
+  "Contract summary|English": {
+   "received": 1748,
+   "done": 1740,
+   "on_time": 1690,
+   "days": 1497
+  },
+  "Contract summary|Non-English": {
+   "received": 393,
+   "done": 383,
+   "on_time": 265,
+   "days": 827
+  },
+  "Data extraction|English": {
+   "received": 1321,
+   "done": 1305,
+   "on_time": 1280,
+   "days": 1132
+  },
+  "Data extraction|Non-English": {
+   "received": 293,
+   "done": 281,
+   "on_time": 196,
+   "days": 585
+  },
+  "NDA check|English": {
+   "received": 1412,
+   "done": 1394,
+   "on_time": 1357,
+   "days": 1169
+  },
+  "NDA check|Non-English": {
+   "received": 349,
+   "done": 337,
+   "on_time": 236,
+   "days": 735
+  }
+ },
+ "open": {
+  "2026-06": 44,
+  "2026-07": 54,
+  "2026-08": 52,
+  "2026-09": 50,
+  "2026-10": 70,
+  "2026-11": 76
+ },
+ "completed": {
+  "2026-06": 1005,
+  "2026-07": 1067,
+  "2026-08": 913,
+  "2026-09": 1049,
+  "2026-10": 1166,
+  "2026-11": 1095
+ },
+ "fees": {
+  "all": 158897,
+  "English": 120660,
+  "Non-English": 38237
+ },
+ "production": {
+  "all": 4923.36,
+  "English": 3383.98,
+  "Non-English": 1539.38
+ },
+ "people": {
+  "Priya": {
+   "hours": 972.49,
+   "production": 676.02,
+   "completed": 1016,
+   "days": 129
+  },
+  "Callum": {
+   "hours": 971.12,
+   "production": 676.63,
+   "completed": 1027,
+   "days": 129
+  },
+  "Noor": {
+   "hours": 973.34,
+   "production": 683.29,
+   "completed": 1035,
+   "days": 129
+  },
+  "Mateo": {
+   "hours": 976.35,
+   "production": 677.87,
+   "completed": 1048,
+   "days": 129
+  },
+  "Hanna": {
+   "hours": 971.39,
+   "production": 670.17,
+   "completed": 1017,
+   "days": 129
+  },
+  "Lena": {
+   "hours": 1103.66,
+   "production": 784.62,
+   "completed": 599,
+   "days": 129
+  },
+  "Tomas": {
+   "hours": 1089.89,
+   "production": 754.76,
+   "completed": 553,
+   "days": 129
+  }
+ },
+ "tasks": {
+  "Meetings": 539.0,
+  "Production": 4923.36,
+  "Quality review": 895.26,
+  "System downtime": 135.24,
+  "Training": 565.38
+ },
+ "issues": {
+  "repeats": 14,
+  "dates": 6,
+  "price": 9
+ }
+}

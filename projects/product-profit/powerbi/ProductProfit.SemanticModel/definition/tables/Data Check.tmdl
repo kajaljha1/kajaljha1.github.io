@@ -1,0 +1,51 @@
+table 'Data Check'
+	lineageTag: 323aeab5-3615-4828-87c9-bd378ce71003
+
+	column CheckNo
+		dataType: int64
+		lineageTag: e6830981-78f0-4be3-afbd-33020f86f854
+		summarizeBy: none
+		sourceColumn: CheckNo
+
+	column CheckName
+		dataType: string
+		lineageTag: 487b0a3d-da59-42ac-b111-dc21432c35ec
+		summarizeBy: none
+		sourceColumn: CheckName
+
+	column FigureA
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 6b3631f4-cea7-42c6-b6b0-df8a6b0b992f
+		summarizeBy: none
+		sourceColumn: FigureA
+
+	column FigureB
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 0aca351d-1e82-457d-ad32-1be67d55ff90
+		summarizeBy: none
+		sourceColumn: FigureB
+
+	column Difference
+		dataType: double
+		formatString: 0.00
+		lineageTag: b65f0fd7-812b-4525-b9fc-0c1c6e25ea0a
+		summarizeBy: none
+		sourceColumn: Difference
+
+	column Result
+		dataType: string
+		lineageTag: 8eb63e04-206a-4666-a175-aea3bfeb0ddf
+		summarizeBy: none
+		sourceColumn: Result
+
+	partition 'Data Check' = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database(Server, Database),
+				    View = Source{[Schema="rpt", Item="DataCheck"]}[Data]
+				in
+				    View
+

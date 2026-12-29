@@ -1,0 +1,36 @@
+relationship sales_date
+	fromColumn: Sales.Date
+	toColumn: Date.Date
+
+relationship sales_product
+	fromColumn: Sales.ProductKey
+	toColumn: Product.ProductKey
+
+relationship sales_channel
+	fromColumn: Sales.ChannelKey
+	toColumn: Channel.ChannelKey
+
+relationship refunds_date
+	fromColumn: Refunds.Date
+	toColumn: Date.Date
+
+relationship refunds_product
+	fromColumn: Refunds.ProductKey
+	toColumn: Product.ProductKey
+
+relationship refunds_channel
+	fromColumn: Refunds.ChannelKey
+	toColumn: Channel.ChannelKey
+
+relationship ads_date
+	fromColumn: Ads.Date
+	toColumn: Date.Date
+
+relationship ads_product
+	fromColumn: Ads.ProductKey
+	toColumn: Product.ProductKey
+
+relationship ads_channel
+	fromColumn: Ads.ChannelKey
+	toColumn: Channel.ChannelKey
+

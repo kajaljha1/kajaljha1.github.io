@@ -1,0 +1,52 @@
+table Date
+	lineageTag: 5b6a763c-d61f-4c73-a07a-54780b798d82
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: dd mmm yyyy
+		lineageTag: acac2f63-b2f3-448a-8d27-85b96fd811b1
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Year
+		dataType: int64
+		lineageTag: 474e7e0a-34e4-42e3-b6dd-626290fb8ab0
+		summarizeBy: none
+		sourceColumn: Year
+
+	column MonthNo
+		dataType: int64
+		isHidden
+		lineageTag: b57963b2-1549-4ca8-88a8-b978a0b424fa
+		summarizeBy: none
+		sourceColumn: MonthNo
+
+	column MonthName
+		dataType: string
+		lineageTag: 95551697-d168-471e-9295-cae85d0d2be1
+		summarizeBy: none
+		sourceColumn: MonthName
+		sortByColumn: MonthNo
+
+	column MonthStart
+		dataType: dateTime
+		formatString: mmm yyyy
+		lineageTag: 73f2a664-f6b2-4261-adaf-d18ecdb89acc
+		summarizeBy: none
+		sourceColumn: MonthStart
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	partition Date = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database(Server, Database),
+				    View = Source{[Schema="rpt", Item="Date"]}[Data]
+				in
+				    View
+

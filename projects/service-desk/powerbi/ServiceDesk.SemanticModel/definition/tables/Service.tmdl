@@ -1,0 +1,14 @@
+table Service
+
+	column Service
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Service
+
+	partition Service = m
+		mode: import
+		source =
+				let
+				    Source = Table.Distinct(Table.SelectColumns(CleanRequests, {"Service"}))
+				in
+				    Source

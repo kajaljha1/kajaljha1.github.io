@@ -1,0 +1,78 @@
+table Sales
+	lineageTag: 61a8f7dc-39eb-40e1-950f-38db868dda32
+
+	column OrderID
+		dataType: int64
+		isHidden
+		lineageTag: 2b2c97f9-1d6f-40ee-816b-cf79288581e3
+		summarizeBy: none
+		sourceColumn: OrderID
+
+	column Date
+		dataType: dateTime
+		isHidden
+		formatString: Long Date
+		lineageTag: 32cacde5-b12e-4be1-a27b-8fa27dabe568
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column ProductKey
+		dataType: int64
+		isHidden
+		lineageTag: 1389cfa3-cd24-4443-b6ff-c3c24e2dca66
+		summarizeBy: none
+		sourceColumn: ProductKey
+
+	column ChannelKey
+		dataType: int64
+		isHidden
+		lineageTag: ac43abfd-4d16-4dbe-a7a9-9891a492ff4f
+		summarizeBy: none
+		sourceColumn: ChannelKey
+
+	column Units
+		dataType: int64
+		isHidden
+		lineageTag: c271da3b-fa99-42f1-b3de-4e547dcb785e
+		summarizeBy: none
+		sourceColumn: Units
+
+	column SalesBeforeRefunds
+		dataType: double
+		isHidden
+		lineageTag: 84c3d01c-1bde-44b1-b555-8c98502eaa74
+		summarizeBy: none
+		sourceColumn: SalesBeforeRefunds
+
+	column ProductCost
+		dataType: double
+		isHidden
+		lineageTag: e7f0c562-fc10-44a8-9fe9-56a15fb64ede
+		summarizeBy: none
+		sourceColumn: ProductCost
+
+	column ChannelFee
+		dataType: double
+		isHidden
+		lineageTag: 52e6e7fc-28bf-4ef3-90ca-769bf5e2c2a9
+		summarizeBy: none
+		sourceColumn: ChannelFee
+
+	column ShippingCost
+		dataType: double
+		isHidden
+		lineageTag: 0f2b62dd-80b4-45bc-8532-08db0f7e8a3b
+		summarizeBy: none
+		sourceColumn: ShippingCost
+
+	partition Sales = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database(Server, Database),
+				    View = Source{[Schema="rpt", Item="Sales"]}[Data]
+				in
+				    View
+

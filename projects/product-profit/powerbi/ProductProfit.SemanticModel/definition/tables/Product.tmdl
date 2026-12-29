@@ -1,0 +1,37 @@
+table Product
+	lineageTag: 190eb7ac-8ee6-418a-b6e4-d91ac7bf6700
+
+	column ProductKey
+		dataType: int64
+		isHidden
+		lineageTag: a7192d3a-b5f7-4ccc-8c9e-7d5fec56c193
+		summarizeBy: none
+		sourceColumn: ProductKey
+
+	column SKU
+		dataType: string
+		lineageTag: 545e48ff-a53f-458d-b9c1-673156fe8970
+		summarizeBy: none
+		sourceColumn: SKU
+
+	column Product
+		dataType: string
+		lineageTag: e98e9b82-3d96-4ec0-8511-326e31f653d7
+		summarizeBy: none
+		sourceColumn: Product
+
+	column Category
+		dataType: string
+		lineageTag: feca71ca-4be4-4dca-9028-6ccb583c04bf
+		summarizeBy: none
+		sourceColumn: Category
+
+	partition Product = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database(Server, Database),
+				    View = Source{[Schema="rpt", Item="Product"]}[Data]
+				in
+				    View
+

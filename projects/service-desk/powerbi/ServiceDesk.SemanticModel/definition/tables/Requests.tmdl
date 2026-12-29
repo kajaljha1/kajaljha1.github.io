@@ -1,0 +1,65 @@
+table Requests
+
+	column RequestID
+		dataType: string
+		summarizeBy: none
+		sourceColumn: RequestID
+
+	column Received
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		summarizeBy: none
+		sourceColumn: Received
+
+	column Completed
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		summarizeBy: none
+		sourceColumn: Completed
+
+	column Service
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Service
+
+	column Language
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Language
+
+	column Documents
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: Documents
+
+	column CompletedBy
+		dataType: string
+		summarizeBy: none
+		sourceColumn: CompletedBy
+
+	column Status
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Status
+
+	column Fee
+		dataType: double
+		isHidden
+		summarizeBy: none
+		sourceColumn: Fee
+
+	/// Working days from received to completed. Weekends and holidays do not count
+	column 'Working Days' = IF(Requests[Status] = "Done", MAX(0, NETWORKDAYS(Requests[Received], Requests[Completed], 1, VALUES(Holidays[Holiday])) - 1))
+		dataType: int64
+		summarizeBy: none
+
+	partition Requests = m
+		mode: import
+		source =
+				let
+				    Source = CleanRequests
+				in
+				    Source

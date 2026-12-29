@@ -1,0 +1,29 @@
+relationship req_received
+	fromColumn: Requests.Received
+	toColumn: 'Date'.Date
+
+relationship req_completed
+	isActive: false
+	fromColumn: Requests.Completed
+	toColumn: 'Date'.Date
+
+relationship req_service
+	fromColumn: Requests.Service
+	toColumn: Service.Service
+
+relationship req_language
+	fromColumn: Requests.Language
+	toColumn: 'Language'.Language
+
+relationship time_date
+	fromColumn: 'Time'.WorkDate
+	toColumn: 'Date'.Date
+
+relationship time_service
+	fromColumn: 'Time'.Service
+	toColumn: Service.Service
+
+relationship time_language
+	fromColumn: 'Time'.Language
+	toColumn: 'Language'.Language
+

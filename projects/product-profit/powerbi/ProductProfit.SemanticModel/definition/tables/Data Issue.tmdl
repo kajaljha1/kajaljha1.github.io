@@ -1,0 +1,43 @@
+table 'Data Issue'
+	lineageTag: 68b150b6-4bc0-44bb-bfea-b0da2e8a0466
+
+	column Source
+		dataType: string
+		lineageTag: f32daaa3-a5a4-419b-9225-13ae0d15e2cf
+		summarizeBy: none
+		sourceColumn: Source
+
+	column Reference
+		dataType: string
+		lineageTag: 39b2009a-f888-475c-bf70-8981f8a8c17e
+		summarizeBy: none
+		sourceColumn: Reference
+
+	column Issue
+		dataType: string
+		lineageTag: db0decd0-de41-4cc7-a789-5d0911dcb936
+		summarizeBy: none
+		sourceColumn: Issue
+
+	column Treatment
+		dataType: string
+		lineageTag: f784a94a-3369-4bc9-8c57-ca394a36a147
+		summarizeBy: none
+		sourceColumn: Treatment
+
+	column Amount
+		dataType: double
+		formatString: #,0.00
+		lineageTag: f4e52ff7-c327-433f-a1d6-f92b34fa5320
+		summarizeBy: none
+		sourceColumn: Amount
+
+	partition 'Data Issue' = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database(Server, Database),
+				    View = Source{[Schema="rpt", Item="DataIssue"]}[Data]
+				in
+				    View
+

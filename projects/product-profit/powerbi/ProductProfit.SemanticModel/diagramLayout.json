@@ -1,0 +1,152 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 916.02624461026767,
+            "y": 234.94437613724995
+          },
+          "nodeIndex": "KPI",
+          "nodeLineageTag": "6d3fb7ef-4142-42e5-9e3e-9211ed226f51",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 396.096984106936,
+            "y": 178.0990184997234
+          },
+          "nodeIndex": "Ads",
+          "nodeLineageTag": "5d00cc22-d5a0-4c35-8919-fd276ec0cfb1",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 530.25297846924855,
+            "y": 591.88875227449989
+          },
+          "nodeIndex": "Channel",
+          "nodeLineageTag": "55d89e8f-875e-485f-b37d-7aa6011cbb36",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1200.0262446102677,
+            "y": 320.94437613724995
+          },
+          "nodeIndex": "Cost Type",
+          "nodeLineageTag": "1f172f7a-0829-43e5-bd81-a0b3cd8976e8",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1484.0262446102677,
+            "y": 272.94437613724995
+          },
+          "nodeIndex": "Data Check",
+          "nodeLineageTag": "323aeab5-3615-4828-87c9-bd378ce71003",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1768.0262446102677,
+            "y": 284.94437613724995
+          },
+          "nodeIndex": "Data Issue",
+          "nodeLineageTag": "68b150b6-4bc0-44bb-bfea-b0da2e8a0466",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 244.91480202350306,
+            "y": 479.09379269284551
+          },
+          "nodeIndex": "Date",
+          "nodeLineageTag": "5b6a763c-d61f-4c73-a07a-54780b798d82",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 341.3684083842129,
+            "y": -50
+          },
+          "nodeIndex": "Product",
+          "nodeLineageTag": "190eb7ac-8ee6-418a-b6e4-d91ac7bf6700",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 202.34960400103239
+          },
+          "nodeIndex": "Refunds",
+          "nodeLineageTag": "1139c4e0-5993-428b-a32e-a5001e177b16",
+          "size": {
+            "height": 224,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 682.02624461026767,
+            "y": 243.12401821897083
+          },
+          "nodeIndex": "Sales",
+          "nodeLineageTag": "61a8f7dc-39eb-40e1-950f-38db868dda32",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

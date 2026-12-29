@@ -1,0 +1,14 @@
+table 'Language'
+
+	column Language
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Language
+
+	partition 'Language' = m
+		mode: import
+		source =
+				let
+				    Source = Table.Distinct(Table.SelectColumns(CleanRequests, {"Language"}))
+				in
+				    Source

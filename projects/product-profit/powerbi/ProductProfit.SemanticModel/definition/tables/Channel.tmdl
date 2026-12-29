@@ -1,0 +1,25 @@
+table Channel
+	lineageTag: 55d89e8f-875e-485f-b37d-7aa6011cbb36
+
+	column ChannelKey
+		dataType: int64
+		isHidden
+		lineageTag: 54a334a3-8468-4a4a-b74d-e075e42f11af
+		summarizeBy: none
+		sourceColumn: ChannelKey
+
+	column Channel
+		dataType: string
+		lineageTag: e8a3b8dd-4928-4d7c-8db7-510b6c205bd0
+		summarizeBy: none
+		sourceColumn: Channel
+
+	partition Channel = m
+		mode: import
+		source =
+				let
+				    Source = Sql.Database(Server, Database),
+				    View = Source{[Schema="rpt", Item="Channel"]}[Data]
+				in
+				    View
+

@@ -1,0 +1,474 @@
+{
+ "months": {
+  "1": {
+   "accounts": {
+    "Revenue": 100634.06,
+    "Cost of goods sold": 55171.68,
+    "Freight & delivery": 5642.47,
+    "Wages": 21500.0,
+    "Rent & utilities": 5389.61,
+    "Vehicles & travel": 1336.48,
+    "Marketing": 1761.08,
+    "Software & phones": 693.34,
+    "Repairs & maintenance": 305.94,
+    "Professional fees": 450.0,
+    "Bank charges": 51.01
+   },
+   "bank": 65467.01,
+   "outstanding": 94358.01,
+   "overdue": 3163.69,
+   "overdue_by_customer": {
+    "Lakeside Events": 3163.69
+   },
+   "over90": 0.0,
+   "unmatched_in": 0.0,
+   "unmatched_in_n": 0,
+   "nobill": 0.0,
+   "nobill_n": 0,
+   "overpaid_bills": {},
+   "overpaid_invoices": {}
+  },
+  "2": {
+   "accounts": {
+    "Revenue": 117521.95,
+    "Cost of goods sold": 66259.0,
+    "Freight & delivery": 6394.88,
+    "Wages": 21500.0,
+    "Rent & utilities": 5426.39,
+    "Vehicles & travel": 1587.79,
+    "Marketing": 485.28,
+    "Uncategorised": 431.01,
+    "Software & phones": 647.56,
+    "Repairs & maintenance": 443.85,
+    "Professional fees": 450.0,
+    "Bank charges": 42.44
+   },
+   "bank": 19967.73,
+   "outstanding": 148989.95,
+   "overdue": 22684.55,
+   "overdue_by_customer": {
+    "Granite Construction": 2976.57,
+    "Harbour View Hotel": 3755.2,
+    "Kestrel Facilities": 8380.8,
+    "Riverside Care Homes": 2950.04,
+    "Summit Food Hall": 2210.39,
+    "Lakeside Events": 2411.55
+   },
+   "over90": 0.0,
+   "unmatched_in": 0.0,
+   "unmatched_in_n": 0,
+   "nobill": 0.0,
+   "nobill_n": 0,
+   "overpaid_bills": {},
+   "overpaid_invoices": {}
+  },
+  "3": {
+   "accounts": {
+    "Revenue": 112340.76,
+    "Cost of goods sold": 63883.64,
+    "Freight & delivery": 6219.54,
+    "Wages": 21500.0,
+    "Rent & utilities": 5093.97,
+    "Vehicles & travel": 1703.09,
+    "Marketing": 1286.96,
+    "Software & phones": 667.84,
+    "Repairs & maintenance": 227.39,
+    "Professional fees": 450.0,
+    "Bank charges": 39.12
+   },
+   "bank": 57772.16,
+   "outstanding": 143466.67,
+   "overdue": 30689.02,
+   "overdue_by_customer": {
+    "Lakeside Events": 4475.8,
+    "Kestrel Facilities": 14354.37,
+    "Pioneer Packaging Co": 1524.18,
+    "Elm Street Schools Trust": 2745.08,
+    "Granite Construction": 4096.35,
+    "Summit Food Hall": 2029.1,
+    "Crown Car Wash": 1464.14
+   },
+   "over90": 0.0,
+   "unmatched_in": 0.0,
+   "unmatched_in_n": 0,
+   "nobill": 186.4,
+   "nobill_n": 1,
+   "overpaid_bills": {},
+   "overpaid_invoices": {}
+  },
+  "4": {
+   "accounts": {
+    "Revenue": 127463.82,
+    "Cost of goods sold": 72794.87,
+    "Freight & delivery": 7013.55,
+    "Wages": 21500.0,
+    "Rent & utilities": 5073.92,
+    "Vehicles & travel": 1529.88,
+    "Uncategorised": 1164.16,
+    "Marketing": 630.69,
+    "Software & phones": 702.88,
+    "Repairs & maintenance": 661.07,
+    "Professional fees": 450.0,
+    "Bank charges": 42.34
+   },
+   "bank": 32676.06,
+   "outstanding": 180462.59,
+   "overdue": 54282.08,
+   "overdue_by_customer": {
+    "Kestrel Facilities": 41586.39,
+    "Pioneer Packaging Co": 3642.71,
+    "Willow Dental Group": 621.93,
+    "Harbour View Hotel": 4986.13,
+    "Riverside Care Homes": 2691.5,
+    "Northgate Clinic": 753.42
+   },
+   "over90": 0.0,
+   "unmatched_in": 0.0,
+   "unmatched_in_n": 0,
+   "nobill": 186.4,
+   "nobill_n": 1,
+   "overpaid_bills": {},
+   "overpaid_invoices": {
+    "INV-10347": 100.0,
+    "INV-10355": 100.0
+   }
+  },
+  "5": {
+   "accounts": {
+    "Revenue": 119739.4,
+    "Cost of goods sold": 66398.22,
+    "Freight & delivery": 6840.13,
+    "Wages": 21500.0,
+    "Rent & utilities": 5241.58,
+    "Vehicles & travel": 1783.46,
+    "Marketing": 1805.06,
+    "Software & phones": 687.8,
+    "Repairs & maintenance": 358.48,
+    "Professional fees": 450.0,
+    "Bank charges": 54.06
+   },
+   "bank": 83137.35,
+   "outstanding": 162050.09,
+   "overdue": 34771.16,
+   "overdue_by_customer": {
+    "Pioneer Packaging Co": 609.67,
+    "Kestrel Facilities": 22539.97,
+    "Northgate Clinic": 2616.98,
+    "Granite Construction": 3684.95,
+    "Willow Dental Group": 595.39,
+    "Summit Food Hall": 3611.32,
+    "Lakeside Events": 1112.88
+   },
+   "over90": 0.0,
+   "unmatched_in": 0.0,
+   "unmatched_in_n": 0,
+   "nobill": 186.4,
+   "nobill_n": 1,
+   "overpaid_bills": {},
+   "overpaid_invoices": {
+    "INV-10347": 100.0,
+    "INV-10355": 100.0
+   }
+  },
+  "6": {
+   "accounts": {
+    "Revenue": 128435.65,
+    "Cost of goods sold": 71372.65,
+    "Freight & delivery": 6849.09,
+    "Wages": 21500.0,
+    "Rent & utilities": 5246.1,
+    "Vehicles & travel": 1674.54,
+    "Marketing": 1241.43,
+    "Software & phones": 719.23,
+    "Repairs & maintenance": 693.08,
+    "Professional fees": 450.0,
+    "Bank charges": 54.24
+   },
+   "bank": 74039.36,
+   "outstanding": 165016.84,
+   "overdue": 42075.01,
+   "overdue_by_customer": {
+    "Pioneer Packaging Co": 609.67,
+    "Northgate Clinic": 753.42,
+    "Kestrel Facilities": 28540.63,
+    "Granite Construction": 5188.63,
+    "Castle Fitness": 2447.55,
+    "Metro Print Works": 1337.4,
+    "Lakeside Events": 2481.7,
+    "Bluebird Bakery": 716.01
+   },
+   "over90": 609.67,
+   "unmatched_in": 0.0,
+   "unmatched_in_n": 0,
+   "nobill": 250.55,
+   "nobill_n": 2,
+   "overpaid_bills": {
+    "BILL-20209": 5288.22
+   },
+   "overpaid_invoices": {
+    "INV-10347": 100.0,
+    "INV-10355": 100.0
+   }
+  },
+  "7": {
+   "accounts": {
+    "Revenue": 121535.24,
+    "Cost of goods sold": 69287.01,
+    "Freight & delivery": 6626.66,
+    "Wages": 22400.0,
+    "Rent & utilities": 5344.61,
+    "Vehicles & travel": 1000.72,
+    "Uncategorised": 693.26,
+    "Marketing": 1454.52,
+    "Software & phones": 700.82,
+    "Repairs & maintenance": 737.23,
+    "Professional fees": 450.0,
+    "Bank charges": 38.52
+   },
+   "bank": 64367.18,
+   "outstanding": 169045.68,
+   "overdue": 43433.68,
+   "overdue_by_customer": {
+    "Pioneer Packaging Co": 609.67,
+    "Northgate Clinic": 753.42,
+    "Kestrel Facilities": 34895.19,
+    "Oakline Property Care": 2573.29,
+    "Riverside Care Homes": 3602.26,
+    "Summit Food Hall": 999.85
+   },
+   "over90": 1363.09,
+   "unmatched_in": 0.0,
+   "unmatched_in_n": 0,
+   "nobill": 250.55,
+   "nobill_n": 2,
+   "overpaid_bills": {
+    "BILL-20209": 5288.22
+   },
+   "overpaid_invoices": {
+    "INV-10347": 100.0,
+    "INV-10355": 100.0
+   }
+  },
+  "8": {
+   "accounts": {
+    "Revenue": 119281.79,
+    "Cost of goods sold": 66292.79,
+    "Freight & delivery": 9649.44,
+    "Wages": 22400.0,
+    "Rent & utilities": 5248.63,
+    "Vehicles & travel": 1663.59,
+    "Marketing": 1013.1,
+    "Software & phones": 699.35,
+    "Repairs & maintenance": 877.26,
+    "Professional fees": 450.0,
+    "Bank charges": 56.34
+   },
+   "bank": 98491.92,
+   "outstanding": 168772.73,
+   "overdue": 51944.14,
+   "overdue_by_customer": {
+    "Pioneer Packaging Co": 609.67,
+    "Northgate Clinic": 3974.11,
+    "Kestrel Facilities": 34273.28,
+    "Elm Street Schools Trust": 5757.06,
+    "Lakeside Events": 3042.85,
+    "Oakline Property Care": 1191.65,
+    "Willow Dental Group": 1869.47,
+    "Castle Fitness": 1226.05
+   },
+   "over90": 1363.09,
+   "unmatched_in": 9036.72,
+   "unmatched_in_n": 4,
+   "nobill": 250.55,
+   "nobill_n": 2,
+   "overpaid_bills": {
+    "BILL-20209": 5288.22,
+    "BILL-20274": 1517.64
+   },
+   "overpaid_invoices": {
+    "INV-10347": 100.0,
+    "INV-10355": 100.0
+   }
+  },
+  "9": {
+   "accounts": {
+    "Revenue": 144299.06,
+    "Cost of goods sold": 82495.8,
+    "Freight & delivery": 11519.69,
+    "Wages": 22400.0,
+    "Rent & utilities": 5207.62,
+    "Vehicles & travel": 1616.02,
+    "Marketing": 1054.81,
+    "Software & phones": 663.27,
+    "Repairs & maintenance": 532.19,
+    "Professional fees": 450.0,
+    "Bank charges": 46.27
+   },
+   "bank": 76776.93,
+   "outstanding": 206641.1,
+   "overdue": 65210.38,
+   "overdue_by_customer": {
+    "Pioneer Packaging Co": 609.67,
+    "Northgate Clinic": 5701.93,
+    "Elm Street Schools Trust": 4907.71,
+    "Willow Dental Group": 1917.51,
+    "Kestrel Facilities": 40947.02,
+    "Castle Fitness": 1030.15,
+    "Harbour View Hotel": 5579.64,
+    "Summit Food Hall": 3193.97,
+    "Lakeside Events": 1322.78
+   },
+   "over90": 1363.09,
+   "unmatched_in": 14616.36,
+   "unmatched_in_n": 5,
+   "nobill": 579.55,
+   "nobill_n": 3,
+   "overpaid_bills": {
+    "BILL-20209": 5288.22,
+    "BILL-20274": 1517.64
+   },
+   "overpaid_invoices": {
+    "INV-10347": 100.0,
+    "INV-10355": 100.0
+   }
+  },
+  "10": {
+   "accounts": {
+    "Revenue": 131894.88,
+    "Cost of goods sold": 73576.08,
+    "Freight & delivery": 10643.68,
+    "Wages": 22400.0,
+    "Rent & utilities": 5330.08,
+    "Vehicles & travel": 1615.61,
+    "Marketing": 1507.17,
+    "Software & phones": 711.31,
+    "Repairs & maintenance": 856.64,
+    "Professional fees": 450.0,
+    "Bank charges": 38.11
+   },
+   "bank": 66760.23,
+   "outstanding": 241058.33,
+   "overdue": 105271.63,
+   "overdue_by_customer": {
+    "Pioneer Packaging Co": 2686.44,
+    "Northgate Clinic": 5444.72,
+    "Elm Street Schools Trust": 4907.71,
+    "Willow Dental Group": 1917.51,
+    "Kestrel Facilities": 80602.24,
+    "Harbour View Hotel": 5579.64,
+    "Summit Food Hall": 487.68,
+    "Granite Construction": 3645.69
+   },
+   "over90": 4583.78,
+   "unmatched_in": 14616.36,
+   "unmatched_in_n": 5,
+   "nobill": 579.55,
+   "nobill_n": 3,
+   "overpaid_bills": {
+    "BILL-20209": 5288.22,
+    "BILL-20274": 1517.64
+   },
+   "overpaid_invoices": {
+    "INV-10347": 100.0,
+    "INV-10355": 100.0
+   }
+  },
+  "11": {
+   "accounts": {
+    "Revenue": 126760.83,
+    "Cost of goods sold": 71090.51,
+    "Freight & delivery": 9938.85,
+    "Wages": 22400.0,
+    "Rent & utilities": 5171.49,
+    "Vehicles & travel": 1319.85,
+    "Marketing": 918.73,
+    "Software & phones": 714.68,
+    "Repairs & maintenance": 719.05,
+    "Professional fees": 450.0,
+    "Bank charges": 53.96
+   },
+   "bank": 67430.13,
+   "outstanding": 249645.65,
+   "overdue": 134257.85,
+   "overdue_by_customer": {
+    "Pioneer Packaging Co": 609.67,
+    "Northgate Clinic": 5444.72,
+    "Elm Street Schools Trust": 8149.62,
+    "Willow Dental Group": 1917.51,
+    "Kestrel Facilities": 99082.44,
+    "Harbour View Hotel": 5579.64,
+    "Summit Food Hall": 1819.91,
+    "Metro Print Works": 3263.33,
+    "Granite Construction": 2041.34,
+    "Lakeside Events": 5333.43,
+    "Bluebird Bakery": 1016.24
+   },
+   "over90": 9646.1,
+   "unmatched_in": 14616.36,
+   "unmatched_in_n": 5,
+   "nobill": 992.05,
+   "nobill_n": 4,
+   "overpaid_bills": {
+    "BILL-20209": 5288.22,
+    "BILL-20274": 1517.64
+   },
+   "overpaid_invoices": {
+    "INV-10347": 100.0,
+    "INV-10355": 100.0
+   }
+  },
+  "12": {
+   "accounts": {
+    "Revenue": 131749.68,
+    "Cost of goods sold": 76229.59,
+    "Freight & delivery": 10106.72,
+    "Wages": 22400.0,
+    "Rent & utilities": 5391.47,
+    "Vehicles & travel": 1560.19,
+    "Marketing": 1080.74,
+    "Software & phones": 713.0,
+    "Repairs & maintenance": 684.24,
+    "Professional fees": 450.0,
+    "Bank charges": 40.7
+   },
+   "bank": 91797.44,
+   "outstanding": 247848.34,
+   "overdue": 122754.51,
+   "overdue_by_customer": {
+    "Pioneer Packaging Co": 2122.43,
+    "Northgate Clinic": 5444.72,
+    "Elm Street Schools Trust": 4907.71,
+    "Willow Dental Group": 1917.51,
+    "Harbour View Hotel": 5579.64,
+    "Summit Food Hall": 487.68,
+    "Kestrel Facilities": 84809.39,
+    "Oakline Property Care": 2255.76,
+    "Granite Construction": 7002.69,
+    "Meadow Vets": 979.51,
+    "Lakeside Events": 7247.47
+   },
+   "over90": 17476.32,
+   "unmatched_in": 14616.36,
+   "unmatched_in_n": 5,
+   "nobill": 992.05,
+   "nobill_n": 4,
+   "overpaid_bills": {
+    "BILL-20209": 5288.22,
+    "BILL-20274": 1517.64
+   },
+   "overpaid_invoices": {
+    "INV-10347": 100.0,
+    "INV-10355": 100.0
+   }
+  }
+ },
+ "duplicates": {
+  "sales": 20,
+  "expenses": 2,
+  "bank": 9
+ },
+ "conflict": "INV-10464",
+ "invoices": 675,
+ "credit_notes": 24,
+ "bills": 324
+}

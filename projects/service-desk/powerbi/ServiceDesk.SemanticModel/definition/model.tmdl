@@ -1,0 +1,15 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+
+	annotation __PBI_TimeIntelligenceEnabled = 0
+
+ref table KPI
+ref table 'Date'
+ref table Service
+ref table 'Language'
+ref table Requests
+ref table 'Time'
+ref table Holidays
+ref table 'Data Check'
